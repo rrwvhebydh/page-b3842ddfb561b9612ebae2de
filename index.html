@@ -1,0 +1,418 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>便宜机场｜按需选择流量的订阅式网络接入说明</title><meta name="description" content="便宜机场以问答的方式说明订阅档位、流量额度、设备数量与客户端配置步骤，帮你按实际用量挑选合适的一档，不夸大线路与节点能力。"><meta name="keywords" content="便宜机场,订阅套餐,流量套餐,机场套餐对比,网络接入说明,客户端配置"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-5777202385.zdhqh.cn/"><meta property="og:type" content="website"><meta property="og:title" content="便宜机场｜按需选择流量的订阅式网络接入说明"><meta property="og:description" content="便宜机场以问答的方式说明订阅档位、流量额度、设备数量与客户端配置步骤，帮你按实际用量挑选合适的一档，不夸大线路与节点能力。"><meta property="og:url" content="https://p-5777202385.zdhqh.cn/"><meta property="og:site_name" content="便宜机场"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-5777202385.zdhqh.cn/", "name": "便宜机场｜按需选择流量的订阅式网络接入说明", "description": "便宜机场以问答的方式说明订阅档位、流量额度、设备数量与客户端配置步骤，帮你按实际用量挑选合适的一档，不夸大线路与节点能力。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="b3842ddfb561b9612ebae2de:48f28233b55d6562caa0d6b3f2e054af186211bd8deb32ced94ef59cb95b8d93:c7c7d7d199e3c0527ea7"></head><body id="top"><style>
+:root{--slate-900:#1c2227;--slate-800:#28323a;--slate-700:#3a4750;--slate-500:#5f6f7a;--slate-300:#b9c3c9;--slate-100:#e7ecef;--slate-50:#f4f7f8;--cyan:#0e8b96;--cyan-deep:#0a6771;--cyan-soft:#e3f2f3;--paper:#fbfcfc}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--slate-800);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--cyan-deep);text-decoration:none;border-bottom:1px solid rgba(14,139,150,.35)}
+a:hover{color:var(--cyan);border-bottom-color:var(--cyan)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.narrow{max-width:748px}
+
+/* 顶部面包屑 + 目录 */
+.topbar{background:var(--slate-900);color:var(--slate-300);font-size:13px;letter-spacing:.02em}
+.topbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;min-height:46px;padding-top:8px;padding-bottom:8px}
+.crumb{color:var(--slate-300)}
+.crumb b{color:#fff;font-weight:600}
+.crumb span{opacity:.55;margin:0 6px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 0;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.toc li{position:relative}
+.toc li+li::before{content:"";position:absolute;left:-1px;top:5px;bottom:5px;width:1px;background:var(--slate-700)}
+.toc a{display:inline-block;padding:2px 12px;color:var(--slate-300);border-bottom:none;font-size:13px}
+.toc a:hover{color:var(--cyan);border-bottom:none}
+
+/* 首屏：长文叙事开篇 */
+.hero{background:linear-gradient(180deg,var(--slate-50) 0%,var(--paper) 78%);border-bottom:1px solid var(--slate-100);padding:64px 0 52px}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:56px;align-items:start}
+.brandline{display:flex;align-items:baseline;gap:14px;margin-bottom:26px}
+.brandmark{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--cyan-deep);font-weight:700;border-bottom:2px solid var(--cyan);padding-bottom:4px}
+.brandmark-tag{font-size:12px;color:var(--slate-500);letter-spacing:.14em}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.24;letter-spacing:-.01em;margin:0 0 26px;color:var(--slate-900);font-weight:800}
+h1 .hl{background:linear-gradient(transparent 66%,rgba(14,139,150,.22) 66%)}
+.lede{font-size:17.5px;color:var(--slate-700);margin:0 0 20px}
+.hero p{margin:0 0 18px;color:var(--slate-700)}
+.hero .closing{margin-top:26px;padding-top:20px;border-top:1px dashed var(--slate-300);color:var(--slate-500);font-size:14.5px}
+.sidepanel{border-left:3px solid var(--cyan);padding:4px 0 4px 20px}
+.sidepanel h2{font-size:13px;letter-spacing:.22em;color:var(--slate-500);font-weight:700;margin:0 0 16px;text-transform:uppercase}
+.sidepanel dl{margin:0}
+.sidepanel dt{font-size:12.5px;letter-spacing:.1em;color:var(--cyan-deep);font-weight:700;margin-top:14px}
+.sidepanel dt:first-child{margin-top:0}
+.sidepanel dd{margin:2px 0 0;font-size:14.5px;color:var(--slate-700)}
+
+/* 通用区块 */
+section{padding:60px 0;border-bottom:1px solid var(--slate-100)}
+.sec-head{display:flex;align-items:flex-end;gap:18px;margin-bottom:34px;flex-wrap:wrap}
+.sec-num{font-size:12px;letter-spacing:.26em;color:var(--cyan-deep);font-weight:700;padding-bottom:6px}
+h2{font-size:clamp(22px,3vw,28px);line-height:1.3;margin:0;color:var(--slate-900);letter-spacing:-.005em}
+.sec-head p{margin:0 0 2px auto;max-width:400px;font-size:14.5px;color:var(--slate-500)}
+
+/* 编号大字压底卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{position:relative;background:#fff;border:1px solid var(--slate-100);padding:26px 22px 30px;overflow:hidden;display:flex;flex-direction:column}
+.card h3{margin:0 0 10px;font-size:17.5px;color:var(--slate-900);position:relative;z-index:1}
+.card p{margin:0;font-size:14.5px;color:var(--slate-700);position:relative;z-index:1}
+.card .bignum{position:absolute;right:-4px;bottom:-30px;font-size:104px;line-height:1;font-weight:800;color:var(--slate-100);letter-spacing:-.04em;z-index:0;user-select:none}
+
+/* 使用说明 */
+.steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{counter-increment:step;display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--slate-100)}
+.steps li:first-child{border-top:none;padding-top:0}
+.steps li::before{content:counter(step,decimal-leading-zero);font-size:26px;font-weight:800;color:var(--cyan);line-height:1.2;letter-spacing:-.02em}
+.steps h3{margin:0 0 6px;font-size:16.5px;color:var(--slate-900)}
+.steps p{margin:0;font-size:15px;color:var(--slate-700)}
+
+/* 套餐：纵向列表逐行展开 */
+.plans{display:grid;gap:0;border-top:1px solid var(--slate-300)}
+.plan{display:grid;grid-template-columns:200px minmax(0,1fr) 180px;gap:28px;padding:30px 0;border-bottom:1px solid var(--slate-100);position:relative}
+.plan.featured{background:linear-gradient(90deg,var(--cyan-soft) 0%,rgba(227,242,243,0) 62%)}
+.plan-id{display:flex;flex-direction:column;gap:8px}
+.plan-id h3{margin:0;font-size:20px;color:var(--slate-900);letter-spacing:-.01em}
+.badge{align-self:flex-start;font-size:11.5px;letter-spacing:.14em;color:#fff;background:var(--cyan);padding:2px 8px;font-weight:700}
+.badge.ghost{background:transparent;color:var(--slate-500);border:1px solid var(--slate-300)}
+.plan-feats{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.plan-feats li{font-size:14.5px;color:var(--slate-700);padding-left:16px;position:relative}
+.plan-feats li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;background:var(--slate-300)}
+.plan.featured .plan-feats li::before{background:var(--cyan)}
+.plan-price{text-align:right;display:flex;flex-direction:column;gap:4px}
+.plan-price .p{font-size:26px;font-weight:800;color:var(--slate-900);letter-spacing:-.02em;line-height:1.2}
+.plan-price .p small{font-size:13px;font-weight:600;color:var(--slate-500);letter-spacing:0}
+.plan-price .y{font-size:13px;color:var(--cyan-deep)}
+.plan-price .note{font-size:12.5px;color:var(--slate-500);margin-top:4px}
+.plans-note{margin-top:22px;font-size:13.5px;color:var(--slate-500);border-left:2px solid var(--slate-300);padding-left:14px}
+
+/* 客户端 */
+.clients{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--slate-100)}
+.client{padding:24px 0;border-bottom:1px solid var(--slate-100);display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-items:start}
+.client:nth-child(odd){padding-right:30px}
+.client:nth-child(even){padding-left:30px;border-left:1px solid var(--slate-100)}
+.client dt{font-size:12.5px;letter-spacing:.16em;color:var(--cyan-deep);font-weight:700;padding-top:3px}
+.client dd{margin:0}
+.client h3{margin:0 0 6px;font-size:16px;color:var(--slate-900)}
+.client p{margin:0;font-size:14.5px;color:var(--slate-700)}
+.client .avail{display:inline-block;margin-top:8px;font-size:12.5px;color:var(--slate-500)}
+
+/* FAQ 编号列表 */
+.faq{counter-reset:qa;list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--slate-300)}
+.faq li{counter-increment:qa;display:grid;grid-template-columns:52px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--slate-100)}
+.faq li::before{content:counter(qa,decimal-leading-zero);font-size:15px;font-weight:800;color:var(--cyan);letter-spacing:.04em;padding-top:2px}
+.faq h3{margin:0 0 8px;font-size:16.5px;color:var(--slate-900);line-height:1.5}
+.faq p{margin:0;font-size:15px;color:var(--slate-700)}
+.faq p+p{margin-top:8px}
+
+/* 结尾 */
+.tail{padding:56px 0 72px;border-bottom:none}
+.tail h2{margin-bottom:16px}
+.tail p{font-size:15.5px;color:var(--slate-700);margin:0 0 14px}
+.tail .mark{margin-top:30px;font-size:12.5px;letter-spacing:.2em;color:var(--slate-500);border-top:1px solid var(--slate-100);padding-top:18px}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .sidepanel{border-left:none;border-top:3px solid var(--cyan);padding:18px 0 0}
+  .cards{grid-template-columns:1fr}
+  .plan{grid-template-columns:1fr;gap:16px}
+  .plan-price{text-align:left}
+  .clients{grid-template-columns:1fr}
+  .client:nth-child(odd){padding-right:0}
+  .client:nth-child(even){padding-left:0;border-left:none}
+  .sec-head p{margin-left:0;max-width:none}
+}
+@media (max-width:560px){
+  body{font-size:15.5px}
+  .hero{padding:44px 0 38px}
+  section{padding:46px 0}
+  .toc{margin-left:0;width:100%}
+  .toc li+li::before{display:none}
+  .toc a{padding:2px 10px 2px 0}
+  .steps li{grid-template-columns:44px minmax(0,1fr);gap:14px}
+  .faq li{grid-template-columns:38px minmax(0,1fr);gap:14px}
+  .client{grid-template-columns:1fr;gap:6px}
+  .card .bignum{font-size:80px}
+}
+</style><div class="topbar">
+  <div class="wrap">
+    <div class="crumb">首页<span>/</span><b>便宜机场 · 订阅说明</b></div>
+    <ul class="toc">
+      <li><a href="#how">怎么用</a></li>
+      <li><a href="#plans">套餐</a></li>
+      <li><a href="#clients">客户端</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#end">写在最后</a></li>
+    </ul>
+  </div>
+</div>
+
+<main>
+
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="brandline">
+          <span class="brandmark">便宜机场</span>
+          <span class="brandmark-tag">订阅说明</span>
+        </div>
+        <h1>便宜机场 · 先算清每月用多少，再决定 <span class="hl">要不要为更大的那一档付钱</span></h1>
+        <p class="lede">大多数人在挑选订阅时，问的第一个问题其实不是“哪档最快”，而是“我到底会用掉多少”。这个问题答对了，后面的选择就简单得多。</p>
+        <p>便宜机场在这里做的事情很朴素：把订阅按流量额度和在线设备数分成三档，把每一档包含什么写在明面上，然后让你按照自己的实际用量去对号入座。我们不做“适合所有人”的表态，因为一个人一天刷两小时视频和一个人只收发邮件，本来就不该买同一档。</p>
+        <p>如果你之前用过别的服务，可能会习惯性地去找“节点数量”“线路等级”这类数字。这一页不会用它们当卖点，因为你在没有实测环境的情况下，很难判断这些数字对你意味着什么。我们更愿意把可以核对的东西先讲清楚：每月多少流量、几台设备、支持哪些终端、以及超出之后会怎样。</p>
+        <p class="closing">下面按“怎么开始 → 三档套餐怎么比 → 客户端怎么装 → 常见疑问”的顺序展开。你如果已经有明确用量，可以直接跳到套餐那一段。</p>
+      </div>
+      <aside class="sidepanel">
+        <h2>本页速览</h2>
+        <dl>
+          <dt>订阅档位</dt>
+          <dd>基础版 / 旗舰版 / 团队版</dd>
+          <dt>计费方式</dt>
+          <dd>按月支付，或按年支付</dd>
+          <dt>设备范围</dt>
+          <dd>3 台 / 5 台 / 20 台同时在线</dd>
+          <dt>流量额度</dt>
+          <dd>100GB / 300GB / 1000GB 每月</dd>
+          <dt>适合谁</dt>
+          <dd>先估用量，再对照档位</dd>
+        </dl>
+      </aside>
+    </div>
+  </header>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01 / 入场</span>
+        <h2>使用前，先把这四步走完</h2>
+        <p>顺序有讲究：先估用量再选档，能省掉一次换档的麻烦。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>估算你一个月的流量</h3>
+            <p>把常用设备上的行为列一遍：看视频、听音频、开视频会议、下载文件、日常浏览。视频和下载通常是主要消耗项，文字类几乎可以忽略。把每天大概的用量乘以 30，再往上留一点余量，就得到你的月度估算值。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>数一下要同时在线的设备</h3>
+            <p>手机、平板、笔记本、家里的电视盒子，各自算一台。要注意“同时在线”这个词：如果你只有两台设备，那基础版的 3 台就够；但如果家里三个人各有手机和电脑，就要往团队版去看。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>对照套餐，选最贴近的一档</h3>
+            <p>不要一上来就选最大档。选择刚好覆盖你估算值的那一档，之后按月观察实际消耗，如果连续两个月都接近上限，再考虑升档。反向降档同样可以操作，前提是周期结束时再调整。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>在设备上装好客户端并导入配置</h3>
+            <p>装好对应系统的客户端，把订阅信息按客户端要求的方式导入，然后确认状态是否正常。首次配置建议只在一台设备上做，确认可用之后再扩展到其他设备，这样出问题时容易定位。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02 / 档位</span>
+        <h2>三档订阅，逐行摊开看</h2>
+        <p>同样的排版、同样的字段，方便你上下对照，而不是被排版带着走。</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-id">
+            <h3>基础版</h3>
+            <span class="badge ghost">入门</span>
+          </div>
+          <ul class="plan-feats">
+            <li>每月 100GB 流量额度</li>
+            <li>支持 3 台设备同时在线</li>
+            <li>适配常规的网页与流媒体使用</li>
+            <li>标准线路池，不含专线资源</li>
+          </ul>
+          <div class="plan-price">
+            <span class="p">¥15 <small>/ 月</small></span>
+            <span class="y">按年付 ¥150 / 年</span>
+            <span class="note">适合单人、轻量使用</span>
+          </div>
+        </article>
+
+        <article class="plan featured">
+          <div class="plan-id">
+            <h3>旗舰版</h3>
+            <span class="badge">主推</span>
+          </div>
+          <ul class="plan-feats">
+            <li>每月 300GB 流量额度</li>
+            <li>支持 5 台设备同时在线</li>
+            <li>含流媒体相关线路与 IPLC 专线资源</li>
+            <li>游戏场景的线路优化配置</li>
+            <li>7×24 工单通道，优先受理</li>
+          </ul>
+          <div class="plan-price">
+            <span class="p">¥35 <small>/ 月</small></span>
+            <span class="y">按年付 ¥350 / 年</span>
+            <span class="note">适合多设备、日常视频为主</span>
+          </div>
+        </article>
+
+        <article class="plan">
+          <div class="plan-id">
+            <h3>团队版</h3>
+            <span class="badge ghost">多设备</span>
+          </div>
+          <ul class="plan-feats">
+            <li>每月 1000GB 流量额度</li>
+            <li>支持 20 台设备同时在线</li>
+            <li>独立的高带宽线路分组</li>
+            <li>可按团队结构自定义路由</li>
+            <li>配备专属对接人处理配置问题</li>
+          </ul>
+          <div class="plan-price">
+            <span class="p">¥85 <small>/ 月</small></span>
+            <span class="y">按年付 ¥850 / 年</span>
+            <span class="note">适合小团队、多人共用</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="plans-note">上面三档的差异集中在三处：流量额度、同时在线设备数、线路分组。价格与年付金额均写在对应行内，年付相当于十个月的价格。实际计费与开通方式以下单页面显示为准；本页不提供购买跳转。</p>
+    </div>
+  </section>
+
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03 / 终端</span>
+        <h2>客户端在哪装、怎么配</h2>
+        <p>按系统分开写，避免把不同平台的步骤混在一起。</p>
+      </div>
+
+      <dl class="clients">
+        <div class="client">
+          <dt>桌面端</dt>
+          <dd>
+            <h3>Windows / macOS</h3>
+            <p>使用各平台常见的图形化客户端，导入订阅信息后即可在界面里切换线路。建议先在电脑上完成一次完整配置，确认可用后再同步到其他终端。</p>
+            <span class="avail">下载地址：请以客户端官方发布渠道为准</span>
+          </dd>
+        </div>
+        <div class="client">
+          <dt>移动端</dt>
+          <dd>
+            <h3>iOS / Android</h3>
+            <p>在对应应用商店内查找主流客户端，按提示导入订阅信息。部分客户端需要手动填写配置项，建议逐项核对，避免粘贴时多带空格。</p>
+            <span class="avail">下载地址：请以应用商店内官方条目为准</span>
+          </dd>
+        </div>
+        <div class="client">
+          <dt>路由器</dt>
+          <dd>
+            <h3>家用路由场景</h3>
+            <p>若希望电视、盒子等设备统一走同一份配置，可在支持的路由器固件上完成设置。这类配置对动手能力要求较高，建议先在一台设备上验证配置无误。</p>
+            <span class="avail">配置方式：以路由器固件文档为准</span>
+          </dd>
+        </div>
+        <div class="client">
+          <dt>说明</dt>
+          <dd>
+            <h3>关于下载链接</h3>
+            <p>本页面不托管任何安装包，也不提供直链下载。所有客户端请通过其官方发布渠道获取，避免使用来源不明的第三方打包版本。</p>
+            <span class="avail">本页无外链下载</span>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04 / 判断</span>
+        <h2>选档时最容易踩的三个坑</h2>
+        <p>都跟“预估”有关，跟线路关系不大。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>把峰值当成日常</h3>
+          <p>某个周末连着看了半天高清视频，就据此选了最大的档。更稳妥的做法是回看整月的大致消耗，而不是拿某一天的峰值做决定。</p>
+          <span class="bignum">01</span>
+        </article>
+        <article class="card">
+          <h3>忽略设备数量</h3>
+          <p>流量够用，但设备数不够，一样会卡住。家里有电视盒子、平板、备用机的时候，先把“同时在线”这一项数清楚，再谈流量。</p>
+          <span class="bignum">02</span>
+        </article>
+        <article class="card">
+          <h3>年付一步到位</h3>
+          <p>年付折算下来更便宜，但在还没摸清自己的用量节奏之前，先按月走一两个周期，等消耗曲线稳定了，再考虑换成年付。</p>
+          <span class="bignum">03</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">05 / 答疑</span>
+        <h2>常见问题</h2>
+        <p>按提问频率排列，答案尽量给到可以照着做的程度。</p>
+      </div>
+
+      <ol class="faq">
+        <li>
+          <div>
+            <h3>流量用超了会怎样？</h3>
+            <p>当月额度用完之后，通常需要等到下一个计费周期恢复，或者按页面提示选择升档。具体处理方式以下单时展示的规则为准，本页不额外承诺任何超出额度后的处理办法。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>“同时在线”到底怎么算？</h3>
+            <p>指的是同一时刻处于连接状态的设备数量。关掉客户端的设备不计入。基础版 3 台、旗舰版 5 台、团队版 20 台，指的是这个意义上的并发数，而不是累计可以登录的设备总数。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>可以先按月试，之后再改年付吗？</h3>
+            <p>可以。先用月付跑一到两个完整周期，观察实际消耗与设备使用情况，再决定是否改为年付。年付金额写在各档价格下方，是否划算取决于你能用多久。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>三档之间的线路有区别吗？</h3>
+            <p>有。基础版使用标准线路池，旗舰版包含流媒体相关线路与 IPLC 专线资源，并做了游戏场景的线路优化；团队版使用独立的高带宽分组，并支持按团队结构自定义路由。具体表现受你本地网络影响，本页不对速率作量化承诺。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>你们提供安装包下载吗？</h3>
+            <p>不提供。客户端请从各自官方发布渠道获取，本页只说明在哪些系统上使用、以及配置时的注意事项，不托管安装文件，也不提供第三方转存链接。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>团队版是给几个人用的？</h3>
+            <p>它的核心指标是 20 台设备同时在线和每月 1000GB 流量，所以更适合几个人共用或多台设备集中管理的场景。人少但设备多的情况，也可以考虑这一档。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>配置失败先从哪里查？</h3>
+            <p>按这个顺序：先确认订阅信息是否完整粘贴、有没有多余空格；再确认客户端版本是否为较新的稳定版；然后在同一台设备上换一个线路分组试一次。三步都排除之后，再通过工单描述具体现象。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tail" id="end">
+    <div class="wrap narrow">
+      <h2>写在最后</h2>
+      <p>选订阅这件事，本质上是一次估算练习。你把流量和设备数估准了，剩下的就是在一个价格表里挑一行，不需要太多技巧。</p>
+      <p>便宜机场把三档的差异都摆在明面上：额度、设备数、线路分组。没有藏在细则里的加项，也没有需要追问才告诉你的事情。如果你看完还是拿不准，就按“先用一个月基础版，观察实际消耗”这条路走，通常两三个周期之后答案会自己浮出来。</p>
+      <p class="mark">便宜机场 · 订阅说明页</p>
+    </div>
+  </section>
+
+</main><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
